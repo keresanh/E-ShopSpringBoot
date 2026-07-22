@@ -1,0 +1,27 @@
+version: '3.8'
+services:
+  eshop-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    container_name: eshop_cosmetics_container
+    depends_on:
+      - db
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/ear2025zs_10
+      - SPRING_DATASOURCE_USERNAME=ear2025zs_10
+      - SPRING_DATASOURCE_PASSWORD=zxc18051
+  db:
+    image: postgres:16-alpine
+    container_name: eshop_cosmetics_db_container
+    environment:
+      - POSTGRES_DB=ear2025zs_10
+      - POSTGRES_USER=ear2025zs_10
+      - POSTGRES_PASSWORD=zxc18051
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

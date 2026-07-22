@@ -1,0 +1,2252 @@
+{
+  "yaakVersion": "2025.9.3",
+  "yaakSchema": 4,
+  "timestamp": "2026-01-04T13:21:50.819122",
+  "resources": {
+    "workspaces": [
+      {
+        "model": "workspace",
+        "id": "wk_qFskQNTzdm",
+        "createdAt": "2025-12-26T14:10:14.499529",
+        "updatedAt": "2025-12-26T14:10:14.499530",
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "eshop_cosmetics",
+        "encryptionKeyChallenge": null,
+        "settingValidateCertificates": true,
+        "settingFollowRedirects": true,
+        "settingRequestTimeout": 0
+      }
+    ],
+    "environments": [],
+    "folders": [
+      {
+        "model": "folder",
+        "id": "fl_ayLKbM66gz",
+        "createdAt": "2025-12-28T10:50:54.708570",
+        "updatedAt": "2025-12-28T10:50:58.248036",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "User",
+        "sortPriority": 6000.0
+      },
+      {
+        "model": "folder",
+        "id": "fl_KLcQVWFZKY",
+        "createdAt": "2025-12-28T10:41:03.667787",
+        "updatedAt": "2025-12-28T10:50:58.247417",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "Rating",
+        "sortPriority": 5000.0
+      },
+      {
+        "model": "folder",
+        "id": "fl_95FshGUjYU",
+        "createdAt": "2025-12-28T10:30:21.463214",
+        "updatedAt": "2025-12-28T10:50:58.246833",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "Order",
+        "sortPriority": 4000.0
+      },
+      {
+        "model": "folder",
+        "id": "fl_QKYbgAP6qk",
+        "createdAt": "2025-12-28T00:28:57.812040",
+        "updatedAt": "2025-12-28T00:28:57.812041",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "createCategory",
+        "sortPriority": -1766881737810.0
+      },
+      {
+        "model": "folder",
+        "id": "fl_fNwmmhuHJ5",
+        "createdAt": "2025-12-27T22:47:25.045413",
+        "updatedAt": "2025-12-27T22:47:25.045414",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "CreateProduct",
+        "sortPriority": -1766875645044.0
+      },
+      {
+        "model": "folder",
+        "id": "fl_9zpScXDBhq",
+        "createdAt": "2025-12-27T22:14:31.794903",
+        "updatedAt": "2025-12-28T10:50:58.246289",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "Product",
+        "sortPriority": 3000.0
+      },
+      {
+        "model": "folder",
+        "id": "fl_HNecXMzKrG",
+        "createdAt": "2025-12-27T21:54:43.714688",
+        "updatedAt": "2025-12-28T10:50:58.245704",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "Category",
+        "sortPriority": 2000.0
+      },
+      {
+        "model": "folder",
+        "id": "fl_QsCReGs8qn",
+        "createdAt": "2025-12-27T21:26:47.158468",
+        "updatedAt": "2025-12-28T10:50:58.243178",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "RegisterAndLogIn",
+        "sortPriority": 0.0
+      },
+      {
+        "model": "folder",
+        "id": "fl_H4RLUsyjhM",
+        "createdAt": "2025-12-27T21:26:28.959733",
+        "updatedAt": "2025-12-28T10:50:58.244976",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "Bag",
+        "sortPriority": 1000.0
+      }
+    ],
+    "httpRequests": [
+      {
+        "model": "http_request",
+        "id": "rq_jjTdNCgnBg",
+        "createdAt": "2026-01-04T12:42:50.762132",
+        "updatedAt": "2026-01-04T12:43:22.808916",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_KLcQVWFZKY",
+        "authentication": {
+          "password": "pass1234",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{ \n  \"productId\": 5, \n  \"stars\": 2 \n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "rgPn4hKRhb"
+          }
+        ],
+        "method": "POST",
+        "name": "Customer_addOrUpdateRating Copy",
+        "sortPriority": 0.001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/ratings",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_ypiemMTFes",
+        "createdAt": "2025-12-29T12:55:06.377970",
+        "updatedAt": "2026-01-04T11:59:13.967222",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "HTTP Request",
+        "sortPriority": -1767012906377.0,
+        "url": "",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_oa4eoiPdFk",
+        "createdAt": "2025-12-29T12:53:36.696846",
+        "updatedAt": "2025-12-29T12:53:36.696847",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "",
+        "sortPriority": -1767012816695.0,
+        "url": "",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_8LvwHLoy7j",
+        "createdAt": "2025-12-28T11:28:23.085944",
+        "updatedAt": "2026-01-04T12:44:24.216734",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_ayLKbM66gz",
+        "authentication": {
+          "password": "pass1234",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": ""
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": false,
+            "name": "",
+            "value": "",
+            "id": "isYEqPZpWU"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "kw4awSKs0A"
+          }
+        ],
+        "method": "POST",
+        "name": "Customer_addToWishlist",
+        "sortPriority": 0.004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/current/wishlist/4",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_FCyQ4kWVzr",
+        "createdAt": "2025-12-28T11:14:25.296566",
+        "updatedAt": "2026-01-04T12:44:35.851891",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_ayLKbM66gz",
+        "authentication": {
+          "password": "pass1234",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": ""
+        },
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_getWishlist",
+        "sortPriority": 0.004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/current/wishlist",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_UicJdH6pYP",
+        "createdAt": "2025-12-28T11:12:49.766632",
+        "updatedAt": "2026-01-04T12:00:12.641366",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QsCReGs8qn",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"login\": \"customer50\",\n  \"password\": \"pass1234\",\n  \"role\": \"CUSTOMER\",\n  \"name\": \"Marie\",\n  \"surname\": \"Nova\",\n  \"phoneNumber\": \"+420111222333\",\n  \"email\": \"marie@example.com.cz\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "IZCXXgdCCh"
+          }
+        ],
+        "method": "POST",
+        "name": "Customer_register00",
+        "sortPriority": 3000.001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/register",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_p5UtDQD8iW",
+        "createdAt": "2025-12-28T11:00:07.258536",
+        "updatedAt": "2026-01-04T12:27:32.882124",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_ayLKbM66gz",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"login\": \"kinderell\",\n  \"password\": \"kind1234\",\n  \"role\": \"CUSTOMER\",\n  \"name\": \"Kinderella\",\n  \"surname\": \"Struzkovaa\",\n  \"phoneNumber\": \"+420765432333\",\n  \"email\": \"kinderella@example.com.cz\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "isYEqPZpWU"
+          }
+        ],
+        "method": "PATCH",
+        "name": "Customer_updateProfile",
+        "sortPriority": 0.004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/current",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_J8LXdfHs7V",
+        "createdAt": "2025-12-28T10:59:19.509420",
+        "updatedAt": "2026-01-04T12:27:26.614262",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_ayLKbM66gz",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"login\": \"kinderella\",\n  \"password\": \"kind1234\",\n  \"role\": \"CUSTOMER\",\n  \"name\": \"Kinderella\",\n  \"surname\": \"Struzkova\",\n  \"phoneNumber\": \"+420111222333\",\n  \"email\": \"kinderella@example.com.cz\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "isYEqPZpWU"
+          }
+        ],
+        "method": "GET",
+        "name": "Customer_getCurrent",
+        "sortPriority": 0.003,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/current",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_VfeXz6R3VC",
+        "createdAt": "2025-12-28T10:56:58.080407",
+        "updatedAt": "2025-12-28T11:12:33.318513",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_ayLKbM66gz",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"login\": \"kinderella\",\n  \"password\": \"kind1234\",\n  \"role\": \"CUSTOMER\",\n  \"name\": \"Kinderella\",\n  \"surname\": \"Struzkova\",\n  \"phoneNumber\": \"+420111222333\",\n  \"email\": \"kinderella@example.com.cz\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "isYEqPZpWU"
+          }
+        ],
+        "method": "POST",
+        "name": "Customer_register",
+        "sortPriority": 0.002,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/register",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_EeowDseFBK",
+        "createdAt": "2025-12-28T10:48:59.145597",
+        "updatedAt": "2026-01-04T12:44:06.524248",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_KLcQVWFZKY",
+        "authentication": {
+          "password": "pass1234",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": ""
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "rgPn4hKRhb"
+          }
+        ],
+        "method": "DELETE",
+        "name": "Customer_deleteRating",
+        "sortPriority": 0.002,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/ratings",
+        "urlParameters": [
+          {
+            "enabled": false,
+            "name": "userId",
+            "value": "202",
+            "id": "SJ9rypm7c5"
+          },
+          {
+            "enabled": true,
+            "name": "productId",
+            "value": "5",
+            "id": "kzENEGmmAx"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "DTdIxZreMJ"
+          }
+        ]
+      },
+      {
+        "model": "http_request",
+        "id": "rq_jzdT4uxht3",
+        "createdAt": "2025-12-28T10:47:27.633292",
+        "updatedAt": "2026-01-04T12:43:34.561360",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_KLcQVWFZKY",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": ""
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "rgPn4hKRhb"
+          }
+        ],
+        "method": "GET",
+        "name": "Customer_getAverageStars",
+        "sortPriority": 0.001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/ratings/average/5",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_eWwTktTWpp",
+        "createdAt": "2025-12-28T10:45:00.189508",
+        "updatedAt": "2026-01-04T12:42:27.871159",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_KLcQVWFZKY",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{ \n  \"productId\": 5, \n  \"stars\": 5 \n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "rgPn4hKRhb"
+          }
+        ],
+        "method": "POST",
+        "name": "Customer_addOrUpdateRating",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/ratings",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_oiH97aLx4X",
+        "createdAt": "2025-12-28T10:37:45.674757",
+        "updatedAt": "2026-01-04T12:42:04.124978",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_95FshGUjYU",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "Customer_cancelOrder",
+        "sortPriority": 0.013000000000000005,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/orders/1/cancellation",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_BDxynmsWt2",
+        "createdAt": "2025-12-28T10:34:53.182984",
+        "updatedAt": "2026-01-04T12:41:33.983697",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_95FshGUjYU",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "Customer_confirmOrder",
+        "sortPriority": 0.012000000000000004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/orders/1/confirmation",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_ioXeE3AM8s",
+        "createdAt": "2025-12-28T10:32:38.037476",
+        "updatedAt": "2026-01-04T12:40:49.642055",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_95FshGUjYU",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "Customer_createOrder",
+        "sortPriority": 0.011000000000000005,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/orders",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_6Uf3VtN3vG",
+        "createdAt": "2025-12-28T10:32:11.738878",
+        "updatedAt": "2026-01-04T12:41:11.005511",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_95FshGUjYU",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_getOrder",
+        "sortPriority": 0.010000000000000002,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/orders/1",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_zdNgohWgNF",
+        "createdAt": "2025-12-28T10:31:11.824983",
+        "updatedAt": "2026-01-04T12:41:20.212688",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_95FshGUjYU",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_getMyOrders",
+        "sortPriority": 0.009000000000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/orders",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_ReL4SejK23",
+        "createdAt": "2025-12-28T10:26:46.270037",
+        "updatedAt": "2026-01-04T12:36:06.783914",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "Admin_moveCategory",
+        "sortPriority": 0.009000000000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories/14/move-under/2",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_iZvA6fnU2L",
+        "createdAt": "2025-12-28T10:25:08.107276",
+        "updatedAt": "2026-01-04T12:36:30.653577",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "DELETE",
+        "name": "Admin_removeProductFromCategory",
+        "sortPriority": 0.009000000000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories/5/products/5",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_haHWsmsxKp",
+        "createdAt": "2025-12-28T10:10:24.024638",
+        "updatedAt": "2026-01-04T12:36:20.642653",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "Admin_addProductToCategory",
+        "sortPriority": 0.009000000000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories/5/products/5",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_7s8KhfbGFd",
+        "createdAt": "2025-12-28T10:08:46.275026",
+        "updatedAt": "2026-01-04T12:34:43.514037",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_getCategoryProducts",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories/10/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_6m6nKyFqch",
+        "createdAt": "2025-12-28T10:01:56.742080",
+        "updatedAt": "2026-01-04T12:25:32.258771",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Soap\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "bp75DkGM5f"
+          }
+        ],
+        "method": "PUT",
+        "name": "Admin_updateCategory",
+        "sortPriority": 0.016000000000000004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories/6",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_o75P4zrUpe",
+        "createdAt": "2025-12-28T10:01:01.925935",
+        "updatedAt": "2025-12-28T10:01:14.071734",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Handmade Soap\",\n  \"parentCategoryId\": 6\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories17",
+        "sortPriority": 0.016000000000000004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_nMvN3orEeJ",
+        "createdAt": "2025-12-28T10:00:14.345332",
+        "updatedAt": "2025-12-28T10:00:30.876862",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Lip Balms\",\n  \"parentCategoryId\": 5\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories16",
+        "sortPriority": 0.015000000000000005,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_puhojxiYrk",
+        "createdAt": "2025-12-28T09:59:39.930813",
+        "updatedAt": "2025-12-28T10:00:00.234253",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Shampoos\",\n  \"parentCategoryId\": 4\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories15",
+        "sortPriority": 0.014000000000000004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_C8egXmJkf9",
+        "createdAt": "2025-12-28T09:58:55.880900",
+        "updatedAt": "2025-12-28T09:59:20.971403",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Hand Creams\",\n  \"parentCategoryId\": 3\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories14",
+        "sortPriority": 0.013000000000000005,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_UXYLAfZdHg",
+        "createdAt": "2025-12-28T09:58:19.333666",
+        "updatedAt": "2026-01-03T20:56:42.793969",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Body Lotions\",\n  \"parentCategoryId\": 2\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories13",
+        "sortPriority": 0.012000000000000004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_SnNjFBtwRD",
+        "createdAt": "2025-12-28T01:00:58.674515",
+        "updatedAt": "2025-12-28T09:58:02.037267",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face Peelings\",\n  \"parentCategoryId\": 1\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories12",
+        "sortPriority": 0.011000000000000005,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_Cr5kMgageV",
+        "createdAt": "2025-12-28T00:59:45.034062",
+        "updatedAt": "2026-01-03T20:56:43.549276",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face Cleansers\",\n  \"parentCategoryId\": 1\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories11",
+        "sortPriority": 0.010000000000000002,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_MeQv2udEGN",
+        "createdAt": "2025-12-28T00:54:51.351514",
+        "updatedAt": "2026-01-04T12:35:36.364235",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "DELETE",
+        "name": "Admin_deleteCategory",
+        "sortPriority": 0.009000000000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories/17",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_f4MJeGSb3Y",
+        "createdAt": "2025-12-28T00:51:46.827594",
+        "updatedAt": "2025-12-28T00:59:42.281207",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Eye Care\",\n  \"parentCategoryId\": 1\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories10",
+        "sortPriority": 0.009000000000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_TCtSR2dw4j",
+        "createdAt": "2025-12-28T00:41:44.885090",
+        "updatedAt": "2025-12-28T00:59:18.880725",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face Masks\",\n  \"parentCategoryId\": 1\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories9",
+        "sortPriority": 0.008,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_SWK4SQdyM5",
+        "createdAt": "2025-12-28T00:39:03.667479",
+        "updatedAt": "2025-12-28T00:59:04.270030",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face Serums\",\n  \"parentCategoryId\": 1\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories8",
+        "sortPriority": 0.007,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_aAYDdNvimu",
+        "createdAt": "2025-12-28T00:36:36.367738",
+        "updatedAt": "2026-01-03T20:56:44.182187",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face Creams\",\n  \"parentCategoryId\": 1\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createSubcategories7",
+        "sortPriority": 0.006,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_SZstA4axQT",
+        "createdAt": "2025-12-28T00:36:08.866862",
+        "updatedAt": "2025-12-28T10:05:29.767651",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Soap\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createCategory6",
+        "sortPriority": 0.005,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_nisVZyoijw",
+        "createdAt": "2025-12-28T00:35:43.582735",
+        "updatedAt": "2025-12-28T00:35:54.801110",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Lip Care\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createCategory5",
+        "sortPriority": 0.004,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_UAEkYQkXQe",
+        "createdAt": "2025-12-28T00:35:11.693598",
+        "updatedAt": "2026-01-03T20:56:45.564664",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Hair Care\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createCategory4",
+        "sortPriority": 0.003,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_RGNpdF736v",
+        "createdAt": "2025-12-28T00:34:39.799964",
+        "updatedAt": "2025-12-28T00:34:56.226652",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Hand Care\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createCategory3",
+        "sortPriority": 0.002,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_BRNUtH8eD2",
+        "createdAt": "2025-12-28T00:31:13.925842",
+        "updatedAt": "2025-12-28T00:34:32.184567",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Body Care\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createCategory2",
+        "sortPriority": 0.001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_pxzBLeWkCQ",
+        "createdAt": "2025-12-27T22:53:35.501705",
+        "updatedAt": "2026-01-04T12:55:44.988087",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face cleanser Foam\",\n  \"price\": 11,\n  \"stock\": 22,\n  \"description\": \"Gentle foaming face cleanser\",\n  \"imageUrl\": \"https://example.com/face-cleanser-foam.png\",\n  \"size\": 200,\n  \"type\": \"FACE CLEANSER\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "MFmA8mKV8A"
+          }
+        ],
+        "method": "PUT",
+        "name": "Admin_updateProduct",
+        "sortPriority": 7000.005000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products/4",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_QHeA4kev7N",
+        "createdAt": "2025-12-27T22:52:40.982659",
+        "updatedAt": "2025-12-27T22:52:52.011740",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face peeling AHA\",\n  \"price\": 80,\n  \"stock\": 14,\n  \"description\": \"Chemical peeling with AHA acids\",\n  \"imageUrl\": \"https://example.com/peeling-aha.png\",\n  \"size\": 50,\n  \"type\": \"FACE PEELING\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct14",
+        "sortPriority": 7000.005000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_jddMLtQvuX",
+        "createdAt": "2025-12-27T22:51:53.748794",
+        "updatedAt": "2025-12-27T22:52:09.142215",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Eye cream Anti-Aging\",\n  \"price\": 65,\n  \"stock\": 12,\n  \"description\": \"Anti-aging eye cream for delicate skin\",\n  \"imageUrl\": \"https://example.com/eye-cream-antiaging.png\",\n  \"size\": 20,\n  \"type\": \"EYE CREAM\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct13",
+        "sortPriority": 7000.004000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_Xh3Uz9GHnu",
+        "createdAt": "2025-12-27T22:51:07.149551",
+        "updatedAt": "2025-12-27T22:51:16.394078",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face mask Sheet Aloe\",\n  \"price\": 70,\n  \"stock\": 50,\n  \"description\": \"Soothing sheet mask with aloe vera\",\n  \"imageUrl\": \"https://example.com/sheet-mask-aloe.png\",\n  \"size\": 25,\n  \"type\": \"SHEET MASK\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct12",
+        "sortPriority": 7000.003000000001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_TwFVNEsB2F",
+        "createdAt": "2025-12-27T22:50:42.648772",
+        "updatedAt": "2025-12-27T22:50:53.918563",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face mask Clay Detox\",\n  \"price\": 90,\n  \"stock\": 18,\n  \"description\": \"Detoxifying clay face mask\",\n  \"imageUrl\": \"https://example.com/mask-clay-detox.png\",\n  \"size\": 100,\n  \"type\": \"FACE MASK\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct11",
+        "sortPriority": 7000.002,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_vmh3RY5ZH8",
+        "createdAt": "2025-12-27T22:49:16.833117",
+        "updatedAt": "2025-12-27T22:50:23.007506",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face serum Hyaluronic Acid\",\n  \"price\": 145,\n  \"stock\": 20,\n  \"description\": \"Hydrating face serum with hyaluronic acid\",\n  \"imageUrl\": \"https://example.com/serum-hyaluronic.png\",\n  \"size\": 30,\n  \"type\": \"FACE SERUM\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct9",
+        "sortPriority": 7000.002,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_WPKjYrydcf",
+        "createdAt": "2025-12-27T22:48:49.799746",
+        "updatedAt": "2025-12-27T22:50:25.772823",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face serum Vitamin C\",\n  \"price\": 150,\n  \"stock\": 15,\n  \"description\": \"Brightening face serum with vitamin C\",\n  \"imageUrl\": \"https://example.com/serum-vitamin-c.png\",\n  \"size\": 30,\n  \"type\": \"FACE SERUM\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct10",
+        "sortPriority": 7000.001,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_ZnTspsgW3R",
+        "createdAt": "2025-12-27T22:46:57.131564",
+        "updatedAt": "2025-12-27T22:48:27.905862",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Hand cream Shea Butter\",\n  \"price\": 15,\n  \"stock\": 30,\n  \"description\": \"Nourishing hand cream with shea butter\",\n  \"imageUrl\": \"https://example.com/hand-cream-shea.png\",\n  \"size\": 75,\n  \"type\": \"CREAM\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct8",
+        "sortPriority": 7000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_GdBkhvU7CU",
+        "createdAt": "2025-12-27T22:46:14.266841",
+        "updatedAt": "2025-12-27T22:47:58.255070",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Lip balm Cherry\",\n  \"price\": 35,\n  \"stock\": 60,\n  \"description\": \"Lip balm with cherry flavor\",\n  \"imageUrl\": \"https://example.com/lip-balm-cherry.png\",\n  \"size\": 10,\n  \"type\": \"LIP BALM\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct7",
+        "sortPriority": 6000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_Ktgxg8G6Zi",
+        "createdAt": "2025-12-27T22:45:38.167220",
+        "updatedAt": "2025-12-27T22:47:48.830046",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Shampoo Repair\",\n  \"price\": 10,\n  \"stock\": 40,\n  \"description\": \"Repairing shampoo for damaged hair\",\n  \"imageUrl\": \"https://example.com/shampoo-repair.png\",\n  \"size\": 250,\n  \"type\": \"SHAMPOO\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct6",
+        "sortPriority": 5000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_Rb9xCXNCqQ",
+        "createdAt": "2025-12-27T22:40:01.934923",
+        "updatedAt": "2026-01-04T12:40:09.311207",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "DELETE",
+        "name": "Admin_deleteProduct",
+        "sortPriority": 10000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products/14",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "6BzQZ3hGJr"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "78N0qpC4DX"
+          }
+        ]
+      },
+      {
+        "model": "http_request",
+        "id": "rq_zeY5CQpZ26",
+        "createdAt": "2025-12-27T22:35:38.169759",
+        "updatedAt": "2025-12-27T22:47:48.828516",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Face cream Aloe\",\n  \"price\": 18,\n  \"stock\": 25,\n  \"description\": \"Moisturizing face cream with aloe vera\",\n  \"imageUrl\": \"https://example.com/face-cream-aloe.png\",\n  \"size\": 50,\n  \"type\": \"FACE CREAM\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "EA88JnGB7G"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct5",
+        "sortPriority": 4000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_gwrT229uNo",
+        "createdAt": "2025-12-27T22:28:32.184470",
+        "updatedAt": "2026-01-04T12:39:55.459522",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_searchProductsPrice",
+        "sortPriority": 9000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products/search?price=10",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "minPrice",
+            "value": "3",
+            "id": "8qwFt47WrN"
+          },
+          {
+            "enabled": true,
+            "name": "maxPrice",
+            "value": "11",
+            "id": "I57asDFdQC"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "WsEQvRTeAg"
+          }
+        ]
+      },
+      {
+        "model": "http_request",
+        "id": "rq_VmWDAoThTB",
+        "createdAt": "2025-12-27T22:28:06.003556",
+        "updatedAt": "2026-01-04T12:39:27.409618",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_searchProductsName",
+        "sortPriority": 7000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products/search?type=soap",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "name",
+            "value": "Soap A",
+            "id": "x3fiU0VHSw"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "49D5XGUaRm"
+          }
+        ]
+      },
+      {
+        "model": "http_request",
+        "id": "rq_LdCnnfxBwH",
+        "createdAt": "2025-12-27T22:23:06.900852",
+        "updatedAt": "2026-01-04T12:37:13.636329",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_getProduct",
+        "sortPriority": 5000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products/1",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_4pqX5hFtk3",
+        "createdAt": "2025-12-27T22:22:53.503578",
+        "updatedAt": "2025-12-27T22:38:02.807888",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Admin_getProduct",
+        "sortPriority": 6000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products/2",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_csZJNmUSXj",
+        "createdAt": "2025-12-27T22:15:00.975745",
+        "updatedAt": "2026-01-04T12:36:57.150684",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_getAllProducts",
+        "sortPriority": 4000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_EaJes7FjSU",
+        "createdAt": "2025-12-27T22:14:40.848469",
+        "updatedAt": "2025-12-27T22:38:02.806205",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_9zpScXDBhq",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Admin_getAllProducts",
+        "sortPriority": 3000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_YbpefcDtqZ",
+        "createdAt": "2025-12-27T22:00:44.866685",
+        "updatedAt": "2026-01-04T12:24:18.030091",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QKYbgAP6qk",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Skin Care\"\n}\n"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "AiyzjyAPDF"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createCategory1",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_D3AdHtAggm",
+        "createdAt": "2025-12-27T22:00:10.300457",
+        "updatedAt": "2026-01-04T12:25:11.994800",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Admin_getCategory",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories/106",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_DaFewKhu8d",
+        "createdAt": "2025-12-27T21:58:11.467940",
+        "updatedAt": "2026-01-04T12:34:00.247930",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Cutomer_getCategory",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_7QNt5FvAX2",
+        "createdAt": "2025-12-27T21:57:04.701810",
+        "updatedAt": "2026-01-04T12:25:10.845412",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Admin_getAllCategory",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_h44CFoEboW",
+        "createdAt": "2025-12-27T21:54:56.588812",
+        "updatedAt": "2026-01-04T12:34:58.838929",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_HNecXMzKrG",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_getAllCategory",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/categories",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_ghWiTyq5G2",
+        "createdAt": "2025-12-27T21:47:39.044858",
+        "updatedAt": "2026-01-04T12:33:45.802341",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_H4RLUsyjhM",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "DELETE",
+        "name": "Customer_clearBag",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/bag",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_UAnheu6cKe",
+        "createdAt": "2025-12-27T21:41:19.784578",
+        "updatedAt": "2026-01-04T12:33:08.060833",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_H4RLUsyjhM",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "DELETE",
+        "name": "Customer_removeProductFromBag",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/bag/items/2",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_pJzoZifrva",
+        "createdAt": "2025-12-27T21:31:10.989669",
+        "updatedAt": "2026-01-04T12:40:33.769991",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_H4RLUsyjhM",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "Customer_addProductToBag",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/bag/items",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "productId",
+            "value": "5",
+            "id": "sYvdmYaukF"
+          },
+          {
+            "enabled": true,
+            "name": "amount",
+            "value": "2",
+            "id": "sf6XujI8pv"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "ARKkwmICIv"
+          }
+        ]
+      },
+      {
+        "model": "http_request",
+        "id": "rq_wXzPZveZnr",
+        "createdAt": "2025-12-27T21:25:59.274079",
+        "updatedAt": "2026-01-04T12:32:10.382553",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_H4RLUsyjhM",
+        "authentication": {
+          "password": "kind1234",
+          "username": "kinderella"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_bag",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/bag",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_okhqLwAUWS",
+        "createdAt": "2025-12-27T14:52:06.500081",
+        "updatedAt": "2025-12-27T22:47:48.827111",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Body lotion 2\",\n  \"price\": 12,\n  \"stock\": 18,\n  \"description\": \"Body lotion\",\n  \"imageUrl\": \"https://example.com/lotion2.png\",\n  \"size\": 150,\n  \"type\": \"BODY LOTION\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "pkQTUKv5xt"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct4",
+        "sortPriority": 3000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_8vsJu9UgGF",
+        "createdAt": "2025-12-27T14:50:37.251423",
+        "updatedAt": "2025-12-27T22:47:48.826115",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Body lotion\",\n  \"price\": 15,\n  \"stock\": 150,\n  \"description\": \"Body lotion\",\n  \"imageUrl\": \"https://example.com/lotion.png\",\n  \"size\": 200,\n  \"type\": \"BODY LOTION\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "afbZ885kFi"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct3",
+        "sortPriority": 2000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_wCGc7QRFML",
+        "createdAt": "2025-12-27T14:47:00.318764",
+        "updatedAt": "2025-12-27T22:47:48.824959",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Hands cream\",\n  \"price\": 4.50,\n  \"stock\": 150,\n  \"description\": \"Hands cream with aloe\",\n  \"imageUrl\": \"https://example.com/handcreamd_aloe.png\",\n  \"size\": 50,\n  \"type\": \"CREAM\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "3KAvjduJiV"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct2",
+        "sortPriority": 1000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_ELfumuWG7p",
+        "createdAt": "2025-12-27T14:28:53.378455",
+        "updatedAt": "2025-12-27T22:55:23.922839",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_fNwmmhuHJ5",
+        "authentication": {
+          "disabled": false,
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Soap A\",\n  \"price\": 10.50,\n  \"stock\": 20,\n  \"description\": \"Handmade soap\",\n  \"imageUrl\": \"https://example.com/soap.png\",\n  \"size\": 100,\n  \"type\": \"SOAP\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "YfsUSH58Wx"
+          }
+        ],
+        "method": "POST",
+        "name": "Admin_createProduct1",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/products",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_wTNEWLHcbN",
+        "createdAt": "2025-12-27T14:20:51.365684",
+        "updatedAt": "2026-01-04T12:24:20.915284",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QsCReGs8qn",
+        "authentication": {
+          "password": "pass123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Admin_login",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/current",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_qzqxqn2bPm",
+        "createdAt": "2025-12-27T13:07:23.775456",
+        "updatedAt": "2026-01-04T12:01:48.970863",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QsCReGs8qn",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"login\": \"customer02\",\n  \"password\": \"k1234\",\n  \"role\": \"CUSTOMER\",\n  \"name\": \"Katr\",\n  \"surname\": \"Struzkova\",\n  \"phoneNumber\": \"+420111222333\",\n  \"email\": \"katris@example.com.cz\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "0ejzJ5M8jW"
+          }
+        ],
+        "method": "POST",
+        "name": "Customer_register",
+        "sortPriority": 2000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/register",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_taQsr7sV9H",
+        "createdAt": "2025-12-27T13:06:42.875406",
+        "updatedAt": "2026-01-04T12:23:35.293593",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QsCReGs8qn",
+        "authentication": {
+          "password": "k1234",
+          "username": "customer02"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Customer_login",
+        "sortPriority": 1000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/current",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_eFREP8DASg",
+        "createdAt": "2025-12-27T13:02:58.195331",
+        "updatedAt": "2026-01-04T12:23:40.767883",
+        "workspaceId": "wk_qFskQNTzdm",
+        "folderId": "fl_QsCReGs8qn",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"login\": \"customer1\",\n  \"password\": \"pass1234\",\n  \"role\": \"CUSTOMER\",\n  \"name\": \"Anna\",\n  \"surname\": \"Nova\",\n  \"phoneNumber\": \"+420111222333\",\n  \"email\": \"anna@example.com.cz\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "IZCXXgdCCh"
+          }
+        ],
+        "method": "POST",
+        "name": "Customer_register01",
+        "sortPriority": 3000.0,
+        "url": "http://localhost:8080/eshop_cosmetics/rest/users/register",
+        "urlParameters": []
+      }
+    ],
+    "grpcRequests": [],
+    "websocketRequests": []
+  }
+}
